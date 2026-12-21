@@ -1,5 +1,5 @@
 // Offline-cache voor de Morsetrainer. Verhoog VERSION bij elke wijziging van de app.
-const VERSION = 'morse-v1';
+const VERSION = 'morse-v2';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', e => {
